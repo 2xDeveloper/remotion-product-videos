@@ -1,0 +1,12 @@
+node_modules/
+out/
+build/
+
+# voice files: see the README
+public/vo/
+
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
